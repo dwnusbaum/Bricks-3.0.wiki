@@ -8,4 +8,4 @@
 
 ### Mark the student
 
-[Back to main page](/Bricks-3.0/)
+[Back to main page](/Bricks-3.0/wiki)

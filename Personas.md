@@ -12,7 +12,6 @@ Karl is a 25 year old PhD student at UNC who did his undergrad at Wisconsin.  He
 
 Suzy is an 18 year old freshman who is considering majoring in Computer Science.  She has done a few coding projects on her own in High School, and is competent in Java and C++.  She is taking COMP 110 because she is unsure of how hard classes will be at UNC and doesn't want to overcommit in her first semester, even though she probably has the skillset to go straight to COMP 401.  Suzy enjoys going out with friends and experiencing the new life at UNC which is much more exciting than her hometown of Cary, NC.  Suzy is very studious, manages her time well, and is taking a manageable 14 hours.  She is active in the debate club.  None of her friends know anything about CS and everything she knows is self-taught via the internet.
 
-behavior patterns, goals, skills, attitudes, and environment,
 ### Mark the student
 
 Mark is a 19 year old sophomore English major who is debating going for a CS minor.  He is from Miami FL and is extremely active in model UN.  Mark is moderately studious and averages a 3.0 GPA.  He plays far too much FIFA with his roommates, who are also in COMP 110 with him. Mark knows how to use a computer, but has zero coding experience.  He mainly browses reddit and social media on his Mac, and has no real understanding of any computer components. He is taking COMP 110 because his friends are in the class, and because he thinks it is marketable know how to code.  HE never goes to office hours and has no real desire to get to know his professor.

@@ -11,8 +11,8 @@
 * Related Links
 
 ## Requirements Deliverables
-* [Concept](/Bricks-3.0/concept.html)
-* [User Stories](/Bricks-3.0/user_stories.html)
+* [Concept](Concept)
+* [User Stories](User-Stories)
 * Personas
 * User Types and Use Cases
 * Requirements

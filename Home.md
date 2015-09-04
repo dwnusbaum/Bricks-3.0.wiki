@@ -13,7 +13,7 @@
 ## Requirements Deliverables
 * [Concept](Concept)
 * [User Stories](User-Stories)
-* Personas
+* [Personas](Personas)
 * User Types and Use Cases
 * Requirements
 

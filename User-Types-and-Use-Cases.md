@@ -1,5 +1,6 @@
 # Student Use Cases
 The student is someone in COMP 110 who is assigned pair programming problems to complete.
+
 1. The student opens a problem.
     - The problem not enabled as a pair programming problem.
         - The student sees the normal interface and nothing special happens.

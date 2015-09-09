@@ -21,11 +21,13 @@ The student is someone in COMP 110 who is assigned pair programming problems to 
 
 # Instructor Use Cases
 The instructor is the only one who creates new problems or edit existing ones.
+
 1. The instructor creates or edits an existing problem.
     - If the instructor checks the "Pair programming" option when editing the problem, then students are able to work on it in pairs.
     - Otherwise, the students are not able to use the pair programming features.
 
-# Teaching Assitant (And Instructor) Use Cases
+# Teaching Assistant (And Instructor) Use Cases
+
 1. The TA grades a problem.
     - A single pair programming problem is only graded once per pair, because it only exists in the database once.
     - The instructor can easily see all of the students associated with a particular solution.

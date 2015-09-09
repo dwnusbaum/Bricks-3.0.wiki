@@ -14,7 +14,7 @@
 * [Concept](Concept)
 * [User Stories](User-Stories)
 * [Personas](Personas)
-* User Types and Use Cases
+* [User Types and Use Cases](User-Types-And-Use-Cases)
 * Requirements
 
 ## Development Deliverables

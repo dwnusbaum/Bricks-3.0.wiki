@@ -7,7 +7,7 @@
 * [Contact Information and Team Roles](#contactInfoAndRoles)
 * [Team Rules](#teamRules)
 * Project Plan
-* [Link to Journal of Meetings and Decisions](/Journal)
+* [Link to Journal of Meetings and Decisions](Journal)
 * Related Links
 
 ## Requirements Deliverables

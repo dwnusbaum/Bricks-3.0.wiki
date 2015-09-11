@@ -46,13 +46,11 @@ Prioritized top to bottom
 
 ##Interfaces
 
-####Already
-**Admin Interface** - Allows professor and TA to manage class, grades, etc.
+#### Existing
+* Admin Interface - Allows professor and TA to manage class, grades, etc.
 
-**Student Interface** - Students use this to attempt problems, submit for grading, etc.
+* Student Interface - Students use this to attempt problems, submit for grading, etc.
 
-**API/Backend** - Interacts with MongoDB
-
-####To Be Added
-**Pair Programming Interface** - A new view in the student interface that will allow students to work together on problems
+#### To be added
+* Pair Programming Interface - A new view in the student interface that will allow students to work together on problems
 

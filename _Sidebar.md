@@ -2,3 +2,5 @@
 * Deliverables
     * [Concept] (Concept)
     * [User Stories] (User-Stories)
+    * [Functional Specification] (Functional-Specification)
+

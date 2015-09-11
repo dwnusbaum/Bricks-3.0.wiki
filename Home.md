@@ -30,7 +30,7 @@
 * Final Presentation
 
 ## Final Deliverables
-* [Functional Spec](Functional-Spec)
+* [Functional Spec](Functional-Specification)
 * Test Plan
 * Design Document
 * User Manual

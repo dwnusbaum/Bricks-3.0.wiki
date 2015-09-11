@@ -36,12 +36,10 @@ The instructor is the only one who creates new problems or edit existing ones.
 
 ##Requirements
 
-Prioritized top to bottom
-
-1. Pair Programming - allow multiple students to work together on the same problem. (Time-consuming task, will take the most time)
-2. Refactor Views - Keep views D.R.Y. Common components are currently copy and pasted into various view files.
-3. Refactor Code - Modularize JavaScript and CSS code into separate, more specific files.
-4. Implement more efficient style checking and grading algorithms.
+1. Pair Programming - Allow multiple students to work together on the same problem.
+2. Refactor Views - Keep views DRY.  Move repeated HTML into templates.
+3. Refactor Code - Move common functions into modules and eliminate monolithic JavaScript.
+4. Implement improved style checking.
 5. Design/Layout changes - Implement better design principles
 
 ##Interfaces

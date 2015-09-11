@@ -44,4 +44,4 @@ Prioritized top to bottom
 4. Implement more efficient style checking and grading algorithms.
 5. Design/Layout changes - Implement better design principles
 
-##Interfactes
+##Interfaces

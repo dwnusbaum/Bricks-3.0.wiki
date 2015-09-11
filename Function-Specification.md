@@ -45,3 +45,12 @@ Prioritized top to bottom
 5. Design/Layout changes - Implement better design principles
 
 ##Interfaces
+
+####Already
+**Admin Interface** - Allows professor and TA to manage class, grades, etc.
+**Student Interface** - Students use this to attempt problems, submit for grading, etc.
+**API/Backend** - Interacts with MongoDB
+
+####To Be Added
+**Pair Programming Interface** - A new view in the student interface that will allow students to work together on problems
+

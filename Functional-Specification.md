@@ -48,7 +48,9 @@ Prioritized top to bottom
 
 ####Already
 **Admin Interface** - Allows professor and TA to manage class, grades, etc.
+
 **Student Interface** - Students use this to attempt problems, submit for grading, etc.
+
 **API/Backend** - Interacts with MongoDB
 
 ####To Be Added

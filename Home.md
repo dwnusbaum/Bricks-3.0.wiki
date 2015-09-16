@@ -21,7 +21,7 @@
 * Platform Analysis and Selection
 * Development Environment
 * Version-controlled Repository
-* Architecture
+* [Architecture](Architecture)
 
 ## Presentations
 * Demo and Design presentation

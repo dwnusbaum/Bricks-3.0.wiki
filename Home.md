@@ -1,5 +1,5 @@
 # Bricks 3.0
-[View on Github](https://github.com/el-devo/Bricks-3.0)
+[View on Github](https://github.com/el-devo/bricks)
 
 ## General Materials
 * [Project Introduction, including Tweet](#projectIntro)

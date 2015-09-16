@@ -16,3 +16,14 @@
 * One submission, but grades are per-user
 * Undecided on whether students get locked together once they start working together.  We need to decide what works best.
 * Meeting with Stotts again Friday 9/18 - 11:30 AM so everyone can make it. Send him an email reminder.
+
+#### Meeting 9/11 - 1:30 PM (Team)
+
+* Set up private repository for us to work on
+* Looked through the code (Found lots of repetition)
+* Created the functional spec
+* Set up local dev environments
+* Came up with some weekly tasks
+    * Jack: Working on refactoring the views (Just using a simple @include)
+    * Devin: Working on creating a script to deploy code to the test server
+    * Dakota: Working on setting up local environments

@@ -20,7 +20,7 @@
 ## Development Deliverables
 * Platform Analysis and Selection
 * Development Environment
-* Version-controlled Repository
+* [Version-controlled Repository](https://github.com/dwnusbaum/bricks) (Login required)
 * [Architecture](Architecture)
 
 ## Presentations

@@ -3,5 +3,5 @@
     * [Concept] (Concept)
     * [User Stories] (User-Stories)
     * [Functional Specification] (Functional-Specification)
-    * [Architecture Diagram](Architecture-Diagram)
+    * [Architecture](Architecture)
 

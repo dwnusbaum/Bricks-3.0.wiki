@@ -27,7 +27,7 @@ The instructor is the only one who creates new problems or edit existing ones.
 
 #### Teaching Assistant (And Instructor) Use Cases
 
-1. The TA grades a problem.
+1. The TA modifies the grade for a submission.
     - A single pair programming problem is only graded once per pair, because it only exists in the database once.
 2. The TA provides feedback to a pair of students on a pair programming problem.
     - The instructor writes his feedback once, and both students are notified automatically.

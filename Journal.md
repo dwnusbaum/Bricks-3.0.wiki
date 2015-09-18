@@ -27,3 +27,10 @@
     * Jack: Working on refactoring the views (Just using a simple @include)
     * Devin: Working on creating a script to deploy code to the test server
     * Dakota: Working on setting up local environments
+
+#### Meeting (Stotts)
+
+* Find a way to decouple feedback from submissions
+* Bug where a user's latest code is being overwritten by other browsers
+* Bug where codemirror autosaves code even if the code hasn't changed
+* Problems with session when server gets killed

@@ -38,3 +38,5 @@
 * Bug where a user's latest code is being overwritten by other browsers
 * Bug where codemirror autosaves code even if the code hasn't changed
 * Problems with session when server gets killed
+* Highlight matching or non-matching braces
+* Change size of text in textarea

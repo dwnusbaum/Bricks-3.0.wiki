@@ -51,7 +51,7 @@ Bricks 3.0 adds pair programming functionality to Bricks, and it enhances the sy
 * We meet in person together on Fridays 2:45-3:15 PM
 
 ###<a name="contactInfoAndRoles"></a> Contact Info and Team Roles
-* Dakota Crawford (ddcrowde@live.unc.edu): Project and client manager
+* Dakota Crowder (ddcrowde@live.unc.edu): Project and client manager
 * Devin Nusbaum (dnusbaum@live.unc.edu): Editor
 * Jack Wohlfert (wohlfert@live.unc.edu): Chief architect
 * Professor Stotts (stotts@cs.unc.edu): Client

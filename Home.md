@@ -47,7 +47,7 @@ Bricks 3.0 adds pair programming functionality to Bricks, and it enhances the sy
 
 ###<a name="meetingSchedule"></a> Schedule of Standing Meetings
 * We meet in person with Professor Pozefsky on Thursdays 8:00-8:30 AM
-* We meet in person with Professor Stotts on Thursdays 2:00-2:30 PM
+* We meet in person with Professor Stotts on Fridays 11:30-12:15 AM
 * We meet in person together on Fridays 2:45-3:15 PM
 
 ###<a name="contactInfoAndRoles"></a> Contact Info and Team Roles

@@ -40,3 +40,12 @@
 * Problems with session when server gets killed
 * Highlight matching or non-matching braces
 * Change size of text in textarea
+
+#### Meeting 9/24 - 8:00 (Pozefsky)
+
+* Sails is our tech talk
+* Discussed Share.js
+* Splitting work into three main categories:
+    1. Pair Programming
+    2. Testing
+    3. Refactoring

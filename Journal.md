@@ -46,6 +46,6 @@
 * Sails is our tech talk
 * Discussed Share.js
 * Splitting work into three main categories:
-    1. Pair Programming
-    2. Testing
-    3. Refactoring
+    1. Pair Programming - Devin
+    2. Testing - Dakota
+    3. Refactoring - Jack

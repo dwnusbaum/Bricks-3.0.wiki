@@ -26,7 +26,7 @@
 * Came up with some weekly tasks
     * Jack: Working on refactoring the views (Just using a simple @include)
     * Devin: Working on creating a script to deploy code to the test server
-    * Dakota: Working on setting up local environments
+    * Dakota: Working on setting up local environments and schedule
 
 #### Meeting 9/17 - 8:00 AM (Pozefsky)
 

@@ -2,8 +2,7 @@
 Draft
 
 What are you planning to test? 
-* Basic UI (Like a primer)
-* Pair programming functionality
+* Unit testing for Basic UI elements, Pair programming functionality (Like a primer)
 * Usability testing (possibly interview / test with a few students in class, with Stotts)
 
 What tools are you going to use?

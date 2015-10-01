@@ -4,6 +4,7 @@ Draft
 What are you planning to test? 
 * Basic UI (Like a primer)
 * Pair programming functionality
+* Usability testing (possibly interview / test with a few students in class, with Stotts)
 
 What tools are you going to use?
 * Mocha (Sails default, js test framework)

@@ -1,7 +1,7 @@
 ###Test Plan
 -Draft-
 
-What are you planning to test?
+What are you planning to test? 
 
 
 What tools are you going to use?

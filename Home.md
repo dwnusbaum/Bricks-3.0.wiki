@@ -5,7 +5,7 @@
 * [Schedule of Standing Meetings](#meetingSchedule)
 * [Contact Information and Team Roles](#contactInfoAndRoles)
 * [Team Rules](#teamRules)
-* [Project Plan](https://docs.google.com/spreadsheets/d/1pITE1E-iLIRGTFw2CBvIxBdrYLUrspwbaicPMTuKh6A/edit?usp=sharing)
+* [Project Plan](https://docs.google.com/spreadsheets/d/1erH2ZPcWJbRZqxI9PyCKlZpLx4KU6ZtYuzJpMxHPoO8/edit?usp=sharing)
 * [Link to Journal of Meetings and Decisions](Journal)
 * Related Links
 

@@ -2,14 +2,14 @@
 Draft
 
 What are you planning to test? 
-* Basic UI
+* Basic UI (Like a primer)
 * Pair programming functionality
 
 What tools are you going to use?
-* Mocha (Sails default)
-* Chai
+* Mocha (Sails default, js test framework)
+* Chai (assertion library)
 * [Sails Testing Docs](http://sailsjs.org/documentation/concepts/testing)
 
 How are you going to generate test cases?
-* Use use cases for pair programming functionality
-* * sdfs
+* Use use cases for pair programming functionality (write out the scenario, expected result, and various data values to test for that use case)
+* List expected behavior

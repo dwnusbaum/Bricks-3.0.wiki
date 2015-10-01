@@ -1,15 +1,15 @@
 ###Test Plan
--Draft-
+Draft
 
 What are you planning to test? 
-
+* Basic UI
+* Pair programming functionality
 
 What tools are you going to use?
-* Mocah
-* Supertest
+* Mocha (Sails default)
+* Chai
 * [Sails Testing Docs](http://sailsjs.org/documentation/concepts/testing)
 
 How are you going to generate test cases?
-
-
-http://sailsjs.org/documentation/concepts/testing
+* Use use cases for pair programming functionality
+* * sdfs

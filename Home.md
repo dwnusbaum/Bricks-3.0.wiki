@@ -25,7 +25,7 @@
 ## Presentations
 * Demo and Design presentation
 * Demo Plan or Presentation
-* Tech Talk
+* [Tech Talk](https://docs.google.com/presentation/d/1swdKGKc8BLKGlDZnj6Dp17U_E1I12kpaOghgE5xH2tQ/edit?usp=sharing)
 * Final Presentation
 
 ## Final Deliverables

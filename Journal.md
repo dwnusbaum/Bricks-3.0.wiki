@@ -50,6 +50,16 @@
     2. Testing - Dakota
     3. Refactoring - Jack
 
+#### Meeting 10/1 - 8:00 (Pozefsky)
+
+#### Meeting 10/2 - 11:30 AM (Stotts)
+
+#### Meeting 10/8 - 8:00 (Pozefsky)
+
+* Edited tech talk presentation
+
+#### Meeting 10/9 - 11:30 AM (Stotts)
+
 #### Meeting 10/22 - 8:00 (Pozefsky)
 
 * Demoed pair programming in code mirror

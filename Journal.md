@@ -47,11 +47,16 @@
 #### Meeting 10/1 - 8:00 (Pozefsky)
 
 #### Meeting 10/2 - 11:30 AM (Stotts)
+* Talked about other things Stotts would like:
+    * Some kind of polling
+    * Clickers
+    * Way for people to share code that hasn't been submitted
 
 #### Meeting 10/8 - 8:00 (Pozefsky)
 * Edited tech talk presentation
 
 #### Meeting 10/9 - 11:30 AM (Stotts)
+* Stotts mentioned polling and sharing unsubmitted code again
 
 #### Meeting 10/22 - 8:00 (Pozefsky)
 * Demoed pair programming in code mirror

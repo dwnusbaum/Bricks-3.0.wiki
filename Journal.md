@@ -57,6 +57,7 @@
 
 #### Meeting 10/9 - 11:30 AM (Stotts)
 * Stotts mentioned polling and sharing unsubmitted code again
+* Showed Stotts a ShareJS demo with a bare textarea
 
 #### Meeting 10/22 - 8:00 (Pozefsky)
 * Demoed pair programming in code mirror

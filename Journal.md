@@ -54,6 +54,7 @@
 
 * Demoed pair programming in code mirror
 * Talked about user flow when working on a pair programming problem
+* Need to update project plan
 
 #### Meeting 10/23 - 11:30 (Stotts)
 

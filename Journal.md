@@ -49,3 +49,14 @@
     1. Pair Programming - Devin
     2. Testing - Dakota
     3. Refactoring - Jack
+
+#### Meeting 10/22 - 8:00 (Pozefsky)
+
+* Demoed pair programming in code mirror
+* Talked about user flow when working on a pair programming problem
+
+#### Meeting 10/23 - 11:30 (Stotts)
+
+* He likes the demo
+* Discussion of what happens if a problem switches from pair to individual or vice versa
+* Emphasis on trying to extract any modular grouping features so that peer editing could be supported

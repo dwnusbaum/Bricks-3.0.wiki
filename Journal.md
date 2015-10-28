@@ -1,5 +1,4 @@
 #### Meeting 9/10 - 8:00 AM (Pozefsky)
-
 * Dev server
 * Github access (read-only, ability to fork)
 * Is chalk okay?

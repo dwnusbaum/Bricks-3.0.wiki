@@ -8,7 +8,6 @@
 * Should students get locked into a pair? If so, how they can they change if they clicked selected wrong person
 
 #### Meeting 9/10 - 2:00 PM (Stotts)
-
 * We now have access to the code
 * Both students should be able to edit at the same time (No chalk)
 * More than 2 people is a possibility
@@ -17,7 +16,6 @@
 * Meeting with Stotts again Friday 9/18 - 11:30 AM so everyone can make it. Send him an email reminder.
 
 #### Meeting 9/11 - 1:30 PM (Team)
-
 * Set up private repository for us to work on
 * Looked through the code (Found lots of repetition)
 * Created the functional spec
@@ -28,11 +26,9 @@
     * Dakota: Working on setting up local environments and schedule
 
 #### Meeting 9/17 - 8:00 AM (Pozefsky)
-
 * Everything looks good
 
 #### Meeting 9/18 - 11:30 AM (Stotts)
-
 * Find a way to decouple feedback from submissions
 * Bug where a user's latest code is being overwritten by other browsers
 * Bug where codemirror autosaves code even if the code hasn't changed
@@ -41,7 +37,6 @@
 * Change size of text in textarea
 
 #### Meeting 9/24 - 8:00 (Pozefsky)
-
 * Sails is our tech talk
 * Discussed Share.js
 * Splitting work into three main categories:
@@ -54,19 +49,16 @@
 #### Meeting 10/2 - 11:30 AM (Stotts)
 
 #### Meeting 10/8 - 8:00 (Pozefsky)
-
 * Edited tech talk presentation
 
 #### Meeting 10/9 - 11:30 AM (Stotts)
 
 #### Meeting 10/22 - 8:00 (Pozefsky)
-
 * Demoed pair programming in code mirror
 * Talked about user flow when working on a pair programming problem
 * Need to update project plan
 
 #### Meeting 10/23 - 11:30 (Stotts)
-
 * He likes the demo
 * Discussion of what happens if a problem switches from pair to individual or vice versa
 * Emphasis on trying to extract any modular grouping features so that peer editing could be supported

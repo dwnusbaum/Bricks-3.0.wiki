@@ -1,6 +1,6 @@
 # Bricks 3.0
 
-[Demo](onefish.cs.unc.edu:2527)
+[Demo](http://onefish.cs.unc.edu:2527)
 
 ## General Materials
 * [Project Introduction, including Tweet](#projectIntro)

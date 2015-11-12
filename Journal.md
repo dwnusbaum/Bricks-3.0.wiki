@@ -59,6 +59,7 @@
 * Stotts mentioned polling and sharing unsubmitted code again
 * Showed Stotts a ShareJS demo with a bare textarea
 * Showed us a bug where "Updating available points twirls forever"
+* Wants ability to filter problems
 
 #### Meeting 10/22 - 8:00 (Pozefsky)
 * Demoed pair programming in code mirror

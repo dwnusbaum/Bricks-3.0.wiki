@@ -25,13 +25,14 @@ The main data model we added is "pairs". Pairs are groups of users who are worki
 
 ## TODO: Detailed module definitions
 
-*Acorn.js*: external js parser
+**Acorn.js**: external js parser
 
-*Pnut.js*: extracts style facts for style grading
+**Pnut.js**: extracts style facts for style grading
 
-*Qunit*: Qunit API external unit testing framework for Pnut
+**Qunit**: Qunit API external unit testing framework for Pnut
 
-*Admin.js*: Controls the display for the admin pages. Reads from the database to create displays for the user.  Writes to the database to create new entries and edit existing ones.
+**Admin.js**: Controls the display for the admin pages. Reads from the database to create displays for the user.  Writes to the database to create new entries and edit existing ones.
+
 *fillProblemEdit(problem): fills in problem edit form with passed problem
 *emptyProblem(): removes all problem information from problem display
 *fillProblemDisplay(problem): fills in information display on problem view with info from passed problem
@@ -48,7 +49,8 @@ getIndividualNone(onyen): generates error message returned when user searches fo
 *reloadSortableFolders(): changes the navigable folders on the left side to sortable folders on the left side
 *loadUsers(): loads interface for editing who is an admin
 
-*Index.js*: Controls the display for the student view pages.  Reads from the database to display existing problem and submission information. Writes to the database when users create new Submissions.
+**Index.js**: Controls the display for the student view pages.  Reads from the database to display existing problem and submission information. Writes to the database when users create new Submissions.
+
 *addProblemToAccordian(): Appends each problem to the correct folder.
 *correct(): inserts a Twitter Bootstrap green checkmark into the element.
 *wrong(): inserts a Twitter Bootstrap red x’s into the element.
@@ -59,7 +61,7 @@ getIndividualNone(onyen): generates error message returned when user searches fo
 *resizeWindow(): Runs when window size changes and adjusts the heights/widths of various page elements.
 *foldersReload(): Reloads the folders when student submits code.
 
-*Paired Programming*
+**Paired Programming**
 * Pair Selection
 * Pair Editor
 * Admin Matrix

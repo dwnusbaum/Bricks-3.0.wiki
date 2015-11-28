@@ -8,10 +8,10 @@ The next three sections give different views of the model defined in the archite
 
 ### Modules
 
-Pair Selection
-Pair Editor
-Admin Matrix
-Pair Programing Server
+* Pair Selection
+* Pair Editor
+* Admin Matrix
+* Pair Programing Server
 
 ### Processes
 

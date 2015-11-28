@@ -19,8 +19,8 @@
 * Requirements
 
 ## Development Deliverables
-* Platform Analysis and Selection
-* Development Environment
+* [Platform Analysis and Selection](Platform-Analysis-and-Selection)
+* [Development Environment](Development-Environment)
 * [Version-controlled Repository](https://github.com/dwnusbaum/bricks) (Login required)
 * [Architecture](Architecture)
 

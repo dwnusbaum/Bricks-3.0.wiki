@@ -209,8 +209,6 @@ message: {
 
 ## Design decisions
 
-This is the place to document any decisions that you made that effected the overall design of the system that you have been capturing on your website. Any dependencies that the application has should be explicitly stated here and the reason for that dependency explained. Decisions about things that you chose not to do are as important as those that you chose to do.
+####Dependencies
 
-In addition, consider this the repository of any other information that will be helpful to the next developer.
-
-Consider this the one document that survives for the developer. It should include references to the other formal deliverables: the functional spec, user manuals, and the test plan, as well a pointer to the code repository.
+**ShareJS**: Server & client library to allow concurrent editing of any kind of content via OT. Allows multiple users to work on the same problem and concurrently edit it.

@@ -70,3 +70,38 @@
 * He likes the demo
 * Discussion of what happens if a problem switches from pair to individual or vice versa
 * Emphasis on trying to extract any modular grouping features so that peer editing could be supported
+
+#### Meeting 10/29 - 8:00 (Pozefsky)
+* Likes the demo, talked about some bugs and how to handle users leaving problems
+
+#### Meeting 10/30 - 8:00 (Stotts)
+*
+
+#### Meeting 11/5 - 11:30 (Pozefsky)
+* Demo to show the list of users in the pair
+* Spoke about the stress testing results
+* Preliminary demo of the admin matrix for pairs
+
+#### Meeting 11/6 - 11:30 (Stotts)
+* He forgot about the meeting, so we didn't speak with him this week.
+
+#### Meeting 11/12 - 11:30 (Pozefsky)
+* Went through the demo and showed the new admin matrix for pairs
+* Demo of submitting pair code
+* Demo of new alerts
+* Spoke about the tests that have been added
+
+#### Meeting 11/13 - 11:30 (Stotts)
+* Devin was unable to attend
+* 
+
+#### Meeting 11/16 - 11:30 (Pozefsky)
+* Demo of showing the number of people in a pair in the user list for a pair problem
+* Fix bug causing share documents to go out of sync when you go to a new problem
+* Demo of local testing for pair programming code
+
+#### Meeting 11/20 - 11:30 (Stotts)
+* We spoke with him using the shared code editor, because he was at home.
+* Talked about what happens when problems are submitted
+* Talked about what happens when user leaves pair
+* Demonstrated that a standard undo works in the shared editor

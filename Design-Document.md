@@ -31,7 +31,208 @@ The main data model we added is "pairs". Pairs are groups of users who are worki
 * Pair Programing Server
 
 ## Detailed data definitions
+#### User
+```
+id,
 
+username: { primary key
+
+type: ‘string’,
+
+required: true,
+
+notEmpty: true,
+
+unique: true
+
+},
+
+displayName: {
+
+type: ‘string’,
+
+required: true
+
+},
+
+admin: {
+
+type: ‘boolean’,
+
+},
+
+latestCode: {
+
+type: ‘string’,
+
+required: true
+
+}
+```
+ 
+
+#### Folder
+````
+id,
+
+name: {
+
+type: ‘string’,
+
+notEmpty: true,
+
+required: true
+
+},
+
+num: {
+
+type: ‘integer’,
+
+notNull: true,
+
+required: true
+
+}
+```
+ 
+
+#### Problem
+```
+id,
+
+type: {
+
+type: ‘string’, //twit(Type what I Type), diy(Do It Yourself), wall(traditional sized program assignment), exam(no help allowed)
+
+notEmpty: true,
+
+required: true
+
+},
+
+phase: {
+
+type: ‘integer’, //0=past, 1=present, 2=future
+
+required: true
+
+},
+
+num: {
+
+type: ‘integer’, //denotes order the question appears in the assignments list
+
+required: true
+
+},
+
+name: {
+
+type: ‘string’, //print name for use in visible interface
+
+notEmpty: true,
+
+required: true
+
+},
+
+language: {
+
+type: ‘string’,
+
+},
+
+folder: { foreign key to Folder
+
+type: ‘string’, //id of containing folder, if not designated, this problem is hidden
+
+notEmpty: true,
+
+required: true
+
+},
+
+text: {
+
+type: ‘string’, //long problem description and correctness/type detail
+
+notEmpty: true,
+
+required: true
+
+},
+
+value: {
+
+type: ‘json’, // points possible to earn ex. { correct:1, style:1 }
+
+required: true
+
+},
+
+onSubmit: ‘string’ // text of a function that decides the correctness of the submission
+
+// isCorrect( code /* function */, semanticData /* json */, solution /* json */ )
+
+ ```
+
+#### Submission
+```
+id,
+
+user: { foreign key referencing User
+
+type: ‘string’,
+
+notEmpty: true,
+
+required: true
+
+},
+
+problem: { foreign key referencing Problem
+
+type: ‘string’,
+
+notEmpty: true,
+
+required: true
+
+},
+
+code: {
+
+type: ‘string’,
+
+notEmpty: true,
+
+required: true
+
+},
+
+style: {
+
+type: ‘json’
+
+},
+
+value: {
+
+type: ‘json’, //correct(functionality points) and style(style points)
+
+required: true
+
+},
+
+message: {
+
+type: ‘string’
+
+}
+```
+
+#### Pairs
 ```
  //Unique identifier of the pair; used as the document ID so each pair sees own instance of ShareJS code window
  id: {

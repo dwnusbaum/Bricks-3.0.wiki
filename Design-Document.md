@@ -32,12 +32,15 @@ If you are using existing modules from other people or sources, be sure to ident
 ## Detailed data definitions
 
 ```
+ //Unique identifier of the pair; used as the document ID so each pair sees own instance of ShareJS code window
+ id: {
+    type: 'string',
+ },
+ //Unique identifier for the problem the pair belongs to
  problem_id: {
     type: 'integer',
  },
- document_id: {
-    type: 'string',
- },
+ //Array of users currently in pair
   users: {
     type: 'json',
  }

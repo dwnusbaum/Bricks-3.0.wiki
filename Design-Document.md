@@ -21,13 +21,14 @@ Explain why the share server is separate from the bricks web server.
 
 The data for the project is stored in MongoDB
 
-Describe the pairs table in the database. Also explain how it is used for pair programming.
+The main data model we added is "pairs". Pairs are groups of users who are working together to complete a specific problem that the administrator has marked to be a paired programming problem. The model consists of a reference to the specific problem, a unique ID used for to create unique instances of the code editor for each pair, and an array of user onyens that are in the pair.
 
 ## TODO: Detailed module definitions
 
-For each module, you now will describe its specifics, including the interfaces, details of decomposition, and key algorithms. If this is a class, you will define its attributes and their types as well as all of the associated methods. You need to describe what functions the methods are doing and a natural language explanation of the attributes. In addition, if there are identifiable invariants, pre- or post-conditions of the methods, they should be documented here. In addition this is the place to define any of the key algorithms that you use. If you are using a standard routine or data structure (e.g., a binary tree), you do not need to do more than state that fact. You should be using a document generator like Javadoc. I do not expect anyone to be creating this section manually. A reference to the generated document is sufficient.
-
-If you are using existing modules from other people or sources, be sure to identify all options and configurations that are set.
+* Pair Selection
+* Pair Editor
+* Admin Matrix
+* Pair Programing Server
 
 ## Detailed data definitions
 

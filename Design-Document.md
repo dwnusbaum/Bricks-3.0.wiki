@@ -1,10 +1,19 @@
 ## Architecture
 
-Remember that this is the starting point for the reader of the document. It is described in the Architecture section of the development deliverables.
+#### Architecture of bricks as setup by previous developers
+Our Bricks auto-grading system is a typical Module-View-Controller web application, so it has a three-layer architecture.
+
+In the representation layer, the View provides clients a user-friendly interface with an organized category layout, so users can directly access different course sections (homework, quiz, test, user info, etc.). The Controller handles the users’ I/O activities. It gives users the ability to run local tests to examine their programming solution on their own machine before a submission. Once the user is confident about their code they can submit the code for grading.
+
+In the business layer, business logic handles the communication between the Controller and the Module. Once the Controller pushes a submitted JavaScript program to this middle level, the JavaScript code will be transformed into a JSON object. The JSON object is an abstract syntax tree that can be used to do a grade evaluation, both on functional correctness and style correctness. The last step of the business layer is to concatenate user information and program grade into a file object and update it to the database.
+
+In the data layer, the database is the core and all the communications between clients and database will be updated to both Viewer and Controller after a successful submission to synchronize all necessary information on all architecture components.
+
+#### Pair Programming additions
+
+In adding the ability for users to work on assignments together, what we call "Pair Programming", we had to change the architecture slightly.  We added an additional server to handle the backend of the pair programming. This is a NodeJS server, which is part of the ShareJS package that we implemented to enable concurrent editing of problems.
 
 ## Decomposition
-
-The next three sections give different views of the model defined in the architecture. The terminology used here is not object-oriented because not all class projects are OO. If your project is OO, feel free to use the OO terminology. This is the next level of decomposition from the architecture. It should flow from the architecture and relate the components, but not define any of the components completely. If you are extending other people's code, you need to explain how pieces relate, but do not need to detail code that you have not written or modified. That's what the next two sections do!
 
 ### Modules
 
@@ -15,7 +24,11 @@ The next three sections give different views of the model defined in the archite
 
 ### Processes
 
-Explain why the share server is separate from the bricks web server.
+We added an additional server that listens on a different port than the backend of bricks. We made this decision for two main reasons
+
+1. It was easier to implement. It is its own server in the package ShareJS and it was simpler to implement as a separate server on Onefish as well. This allowed us to implement it quickly without compromising the already working Bricks backend.
+
+2. Separation of concerns. If one server crashes, the other one will still be active. If there is a bug on one server, it's easier to debug it as we will know where the bug originated.
 
 ### Data
 

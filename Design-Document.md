@@ -19,12 +19,47 @@ Explain why the share server is separate from the bricks web server.
 
 ### Data
 
-The data for the project is stored in MongoDB
-
 The main data model we added is "pairs". Pairs are groups of users who are working together to complete a specific problem that the administrator has marked to be a paired programming problem. The model consists of a reference to the specific problem, a unique ID used for to create unique instances of the code editor for each pair, and an array of user onyens that are in the pair.
+
+(see detailed data definitions for more detailed look at pairs)
 
 ## TODO: Detailed module definitions
 
+*Acorn.js*: external js parser
+
+*Pnut.js*: extracts style facts for style grading
+
+*Qunit*: Qunit API external unit testing framework for Pnut
+
+*Admin.js*: Controls the display for the admin pages. Reads from the database to create displays for the user.  Writes to the database to create new entries and edit existing ones.
+*fillProblemEdit(problem): fills in problem edit form with passed problem
+*emptyProblem(): removes all problem information from problem display
+*fillProblemDisplay(problem): fills in information display on problem view with info from passed problem
+*getStudentResults(problem): fills in student results table for given problem
+*updateProblemProgressBar(): updates the problem progress bar and functionality/style indicators for the current problem
+*problemCorrect(user, problem, student, totalStudents): fills in information of a particular student for the results table on the problem view
+*getStudentList(): fills in general view students list
+*getSubmission(submission, user, problem): fills in information for a given submission on the submission view
+*getIndividual(user, refresh): fills in individual student’s information for student view. if given student’s information is already loaded, it will reload the information only if refresh = true
+getIndividualNone(onyen): generates error message returned when user searches for an onyen that is not in the database
+*reloadFolders(): reloads the navigable folder list on the left side
+*addFolder(folder): adds folder to the navigable folder list on the left side
+*addProblemToAccordian(problem, folderName): adds problem to its proper folder in the navigable folder list on the left side
+*reloadSortableFolders(): changes the navigable folders on the left side to sortable folders on the left side
+*loadUsers(): loads interface for editing who is an admin
+
+*Index.js*: Controls the display for the student view pages.  Reads from the database to display existing problem and submission information. Writes to the database when users create new Submissions.
+*addProblemToAccordian(): Appends each problem to the correct folder.
+*correct(): inserts a Twitter Bootstrap green checkmark into the element.
+*wrong(): inserts a Twitter Bootstrap red x’s into the element.
+*inProgress(): inserts a Twitter Bootstrap red minus into the element.
+*addFolder(): Appends folders to the left menu.
+*addProbInfo(): Loads problem view on the right side of the interface when a student clicks a problem from the menu bar.
+*addSubmission(): Sends code from codemirror to be graded and updates the score box in the user interface based on the result.
+*resizeWindow(): Runs when window size changes and adjusts the heights/widths of various page elements.
+*foldersReload(): Reloads the folders when student submits code.
+
+*Paired Programming*
 * Pair Selection
 * Pair Editor
 * Admin Matrix

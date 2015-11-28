@@ -4,4 +4,6 @@
     * [User Stories] (User-Stories)
     * [Functional Specification] (Functional-Specification)
     * [Architecture](Architecture)
+    * [Design Document](Design-Document)
+    * [User Manual](User-Manual)
 

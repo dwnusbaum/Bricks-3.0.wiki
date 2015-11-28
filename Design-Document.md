@@ -19,6 +19,13 @@ Explain why the share server is separate from the bricks web server.
 
 ### Data
 
+The data for the project is stored in MongoDB
+
+Folder: Has many associated Problems
+Problem: Has one associated Folder, and many associated Submissions
+Submission: Has one associated User, and one associated Problem
+User: Has many associated Submissions
+
 Describe the pairs table in the database. Also explain how it is used for pair programming.
 
 ## TODO: Detailed module definitions
@@ -29,7 +36,17 @@ If you are using existing modules from other people or sources, be sure to ident
 
 ## Detailed data definitions
 
-Give the exact format of the pairs database table.
+```
+ problem_id: {
+      type: 'integer',
+    },
+    document_id: {
+      type: 'string',
+    },
+    users: {
+      type: 'json',
+    }
+```
 
 ## Design decisions
 

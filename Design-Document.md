@@ -212,3 +212,11 @@ message: {
 ####Dependencies
 
 **ShareJS**: Server & client library to allow concurrent editing of any kind of content via OT. Allows multiple users to work on the same problem and concurrently edit it.
+
+**Toastr**: JS notification library
+
+**Bootbox**: Custom confirm and alert dialog boxes
+
+**Bootstrap**: Frontend responsive framework. Includes CSS and JS functions built on top of jQuery.
+
+**jQuery**: Base Javascript library. Allows easy manipulation of DOM

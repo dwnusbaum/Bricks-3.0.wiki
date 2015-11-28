@@ -75,7 +75,7 @@
 * Likes the demo, talked about some bugs and how to handle users leaving problems
 
 #### Meeting 10/30 - 8:00 (Stotts)
-*
+* ...
 
 #### Meeting 11/5 - 11:30 (Pozefsky)
 * Demo to show the list of users in the pair

@@ -17,10 +17,10 @@ In adding the ability for users to work on assignments together, what we call "P
 
 ### Modules
 
-* Pair Selection
-* Pair Editor
-* Admin Matrix
-* Pair Programing Server
+* **Pair Selection** - Controller logic, which allows users to choose and leave pairs, as well as providing a unique document ID, so each pair is concurrently editing a separate document instance.
+* **Pair Editor** - Connected existing editor, CodeMirror, to ShareJS to allow concurrent editing on frontend.
+* **Admin Matrix** - Altered the Admin matrix slightly to show which users are in which groups.
+* **Pair Programing Server** - Additional server added to handle the backend of concurrent editing of documents.
 
 ### Processes
 

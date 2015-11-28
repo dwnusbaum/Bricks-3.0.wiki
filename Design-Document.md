@@ -209,6 +209,8 @@ message: {
 
 ## Design decisions
 
+The biggest design decision that we had to make was how to setup pairs. EXPLAIN MORE ABOUT THIS HERE
+
 ####Dependencies
 
 **ShareJS**: Server & client library to allow concurrent editing of any kind of content via OT. Allows multiple users to work on the same problem and concurrently edit it.

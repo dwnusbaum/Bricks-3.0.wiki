@@ -2,8 +2,9 @@
 Draft
 
 What are you planning to test? 
-* Unit testing for Basic UI elements, Pair programming functionality (Like a primer)
-* Usability testing (possibly interview / test with a few students in class, with Stotts)
+* Testing of pair programming functionality
+* Number of students that can interact with pair programming documents at the same time (large number of students on one document as well as many documents with a few students)
+* Usability of pair programming interface (possibly interview / test with a few students in class, with Stotts)
 
 What tools are you going to use?
 * Mocha (Sails default, js test framework)

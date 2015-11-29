@@ -46,21 +46,21 @@ The main data model we added is "pairs". Pairs are groups of users who are worki
 
 **Admin.js**: Controls the display for the admin pages. Reads from the database to create displays for the user.  Writes to the database to create new entries and edit existing ones.
 
-*fillProblemEdit(problem): fills in problem edit form with passed problem
-*emptyProblem(): removes all problem information from problem display
-*fillProblemDisplay(problem): fills in information display on problem view with info from passed problem
-*getStudentResults(problem): fills in student results table for given problem
-*updateProblemProgressBar(): updates the problem progress bar and functionality/style indicators for the current problem
-*problemCorrect(user, problem, student, totalStudents): fills in information of a particular student for the results table on the problem view
-*getStudentList(): fills in general view students list
-*getSubmission(submission, user, problem): fills in information for a given submission on the submission view
-*getIndividual(user, refresh): fills in individual student’s information for student view. if given student’s information is already loaded, it will reload the information only if refresh = true
+* fillProblemEdit(problem): fills in problem edit form with passed problem
+* emptyProblem(): removes all problem information from problem display
+* fillProblemDisplay(problem): fills in information display on problem view with info from passed problem
+* getStudentResults(problem): fills in student results table for given problem
+* updateProblemProgressBar(): updates the problem progress bar and functionality/style indicators for the current problem
+* problemCorrect(user, problem, student, totalStudents): fills in information of a particular student for the results table on the problem view
+* getStudentList(): fills in general view students list
+* getSubmission(submission, user, problem): fills in information for a given submission on the submission view
+* getIndividual(user, refresh): fills in individual student’s information for student view. if given student’s information is already loaded, it will reload the information only if refresh = true
 getIndividualNone(onyen): generates error message returned when user searches for an onyen that is not in the database
-*reloadFolders(): reloads the navigable folder list on the left side
-*addFolder(folder): adds folder to the navigable folder list on the left side
-*addProblemToAccordian(problem, folderName): adds problem to its proper folder in the navigable folder list on the left side
-*reloadSortableFolders(): changes the navigable folders on the left side to sortable folders on the left side
-*loadUsers(): loads interface for editing who is an admin
+* reloadFolders(): reloads the navigable folder list on the left side
+* addFolder(folder): adds folder to the navigable folder list on the left side
+* addProblemToAccordian(problem, folderName): adds problem to its proper folder in the navigable folder list on the left side
+* reloadSortableFolders(): changes the navigable folders on the left side to sortable folders on the left side
+* loadUsers(): loads interface for editing who is an admin
 
 **Index.js**: Controls the display for the student view pages.  Reads from the database to display existing problem and submission information. Writes to the database when users create new Submissions.
 

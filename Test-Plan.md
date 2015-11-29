@@ -1,5 +1,4 @@
 ###Test Plan
-Draft
 
 What are you planning to test? 
 * Testing of pair programming functionality

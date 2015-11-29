@@ -64,15 +64,15 @@ getIndividualNone(onyen): generates error message returned when user searches fo
 
 **Index.js**: Controls the display for the student view pages.  Reads from the database to display existing problem and submission information. Writes to the database when users create new Submissions.
 
-*addProblemToAccordian(): Appends each problem to the correct folder.
-*correct(): inserts a Twitter Bootstrap green checkmark into the element.
-*wrong(): inserts a Twitter Bootstrap red x’s into the element.
-*inProgress(): inserts a Twitter Bootstrap red minus into the element.
-*addFolder(): Appends folders to the left menu.
-*addProbInfo(): Loads problem view on the right side of the interface when a student clicks a problem from the menu bar.
-*addSubmission(): Sends code from codemirror to be graded and updates the score box in the user interface based on the result.
-*resizeWindow(): Runs when window size changes and adjusts the heights/widths of various page elements.
-*foldersReload(): Reloads the folders when student submits code.
+* addProblemToAccordian(): Appends each problem to the correct folder.
+* correct(): inserts a Twitter Bootstrap green checkmark into the element.
+* wrong(): inserts a Twitter Bootstrap red x’s into the element.
+* inProgress(): inserts a Twitter Bootstrap red minus into the element.
+* addFolder(): Appends folders to the left menu.
+* addProbInfo(): Loads problem view on the right side of the interface when a student clicks a problem from the menu bar.
+* addSubmission(): Sends code from codemirror to be graded and updates the score box in the user interface based on the result.
+* resizeWindow(): Runs when window size changes and adjusts the heights/widths of various page elements.
+* foldersReload(): Reloads the folders when student submits code.
 
 **Paired Programming**
 * Pair Selection

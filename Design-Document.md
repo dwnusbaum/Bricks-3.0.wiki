@@ -222,16 +222,16 @@ message: {
 
 ## Design decisions
 
-The biggest design decision that we had to make was how to setup pairs. EXPLAIN MORE ABOUT THIS HERE
+The biggest design decision that we had to make was how to setup pairs. We decided that pairs would be stored per problem, and that each user can only be in one pair on a specific problem at a time. This means that we do not have a record of all pairs that a user works with on a specific problem, we only have a record of their most recent pair.  To keep track of past pairs, we decided that it was sufficient to store the list of users in each pair in the submissions of each of the group members. This way, a single, simple lookup in the pairs table gives us the current state of all pairs, which we can use to display the ui for selecting a pair to join, but we also still have a record of who worked in pairs together at the time of submission. Students could game this system by leaving a pair right before their former group member submits code for the problem, but after talking with Professor Stotts we decided this was an acceptable tradeoff.
 
 ####Dependencies
 
-**ShareJS**: Server & client library to allow concurrent editing of any kind of content via OT. Allows multiple users to work on the same problem and concurrently edit it.
+**ShareJS**: Server & client library to allow concurrent editing of any kind of content via OT (Operational Transform, same technology behind Google Docs). Allows multiple users to work on the same problem and concurrently edit it.
 
 **Toastr**: JS notification library
 
 **Bootbox**: Custom confirm and alert dialog boxes
 
-**Bootstrap**: Frontend responsive framework. Includes CSS and JS functions built on top of jQuery.
+**Bootstrap**: Responsive frontend framework. Includes CSS and JS functions built on top of jQuery.
 
-**jQuery**: Base Javascript library. Allows easy manipulation of DOM
+**jQuery**: Base Javascript library. Allows easy manipulation of DOM elements.

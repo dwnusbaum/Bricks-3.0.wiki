@@ -32,6 +32,8 @@ We added an additional server that listens on a different port than the backend 
 
 ### Data
 
+Bricks uses MongoDB as its database system.
+
 The main data model we added is "pairs". Pairs are groups of users who are working together to complete a specific problem that the administrator has marked to be a paired programming problem. The model consists of a reference to the specific problem, a unique ID used for to create unique instances of the code editor for each pair, and an array of user onyens that are in the pair.
 
 (see detailed data definitions for more detailed look at pairs)

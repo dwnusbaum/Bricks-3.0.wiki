@@ -84,6 +84,7 @@ getIndividualNone(onyen): generates error message returned when user searches fo
 
 ## Detailed data definitions
 #### User
+Consist of both students and admins. Admin field will be set to true if the user has admin privileges. Every user has student privileges, allowing admins to test problems as a student would see.
 ```
 id,
 username: { //primary key
@@ -107,6 +108,7 @@ latestCode: {
  
 
 #### Folder
+Folders represent folders of problems, allowing problems to be categorized on the sidebar for both students and admins.
 ````
 id,
 name: {
@@ -122,6 +124,7 @@ num: {
 ```
  
 #### Problem
+Created by admins with various settings. Each problem can be submitted up to "max_submissions" by a user.
 ```
 id,
 type: {
@@ -172,6 +175,7 @@ onSubmit: ‘string’ // text of a function that decides the correctness of the
  ```
 
 #### Submission
+Individual submissions of problems by users. Each submission has a grade, and can be shared or receive feedback.
 ```
 id,
 //foreign key referencing User
@@ -207,6 +211,8 @@ message: {
 ```
 
 #### Pairs
+
+Groups of users working on a paired programming problem together. Users can only be in one pair per problem. 
 ```
  //Unique identifier of the pair; used as the document ID so each pair sees own instance of ShareJS code window
  id: {

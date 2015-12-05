@@ -34,13 +34,16 @@ The instructor is the only one who creates new problems or edit existing ones.
 3. The TA wants to view which students are working together (On the Matrix).
     - The matrix for a particular problem groups the students according to who is working together.
 
-##Requirements
+## Requirements from Client
 
 1. Pair Programming - Allow multiple students to work together on the same problem.
-2. Refactor Views - Keep views DRY.  Move repeated HTML into templates.
-3. Refactor Code - Move common functions into modules and eliminate monolithic JavaScript.
-4. Implement improved style checking.
-5. Design/Layout changes - Implement better design principles
+2. Implement improved style checking.
+3. Add polling/clickers
+
+## Self-imposed Requirements
+1. Refactor Views - Keep views DRY.  Move repeated HTML into templates.
+2. Refactor Code - Move common procedures functions into functions and reduce monolithic JavaScript.
+3. Design/Layout changes - Implement better design principles
 
 ##Interfaces
 

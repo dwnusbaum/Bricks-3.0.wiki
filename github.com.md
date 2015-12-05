@@ -4,8 +4,8 @@ If you just want to test it, there is a demo version [here](http://onefish.cs.un
 
 If you want to install Bricks yourself, use the following instructions:
 
-#### Installing NodeJS, Sails, and Bower, and other top-level JavaScript dependencies
-1. Download and run the installer for your system from [here](https://nodejs.org/en/download/).
+#### Installing Node.js, Sails, and Bower, and other top-level JavaScript dependencies
+1. Download and run the installer for Node.js for your system from [here](https://nodejs.org/en/download/).
 2. In the terminal, run `npm install -g sails bower grunt`
 
 #### Installing MongoDB

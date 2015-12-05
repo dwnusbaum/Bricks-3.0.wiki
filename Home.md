@@ -65,3 +65,5 @@ Bricks 3.0 adds pair programming functionality to Bricks, and it enhances the sy
     * If a teammate does not respond to something in the alloted time frame, then the other teammates may decide what to do without him.
     * If a teammate feels that they will miss a deadline, then they should notify the other teammates ASAP, and they *must* notify the other teammates within at least 48 hours of the deadline.
 * Coding practices
+    * Indent using 2 spaces
+    * camelCase variable names

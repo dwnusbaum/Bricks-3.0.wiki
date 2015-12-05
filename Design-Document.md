@@ -230,7 +230,7 @@ Groups of users working on a paired programming problem together. Users can only
 
 The biggest design decision that we had to make was how to setup pairs. We decided that pairs would be stored per problem, and that each user can only be in one pair on a specific problem at a time. This means that we do not have a record of all pairs that a user works with on a specific problem, we only have a record of their most recent pair.  To keep track of past pairs, we decided that it was sufficient to store the list of users in each pair in the submissions of each of the group members. This way, a single, simple lookup in the pairs table gives us the current state of all pairs, which we can use to display the UI for selecting a pair to join, but we also still have a record of who worked in pairs together at the time of submission. Students could game this system by leaving a pair right before their former group member submits code for the problem, but after talking with Professor Stotts we decided this was an acceptable tradeoff.
 
-If a user tries to connect to a pair programming problem while the pair programming server is down, the shared code editor will display "Connecting.." forever. This means that the server is down or the user is unable to connect to the server. 
+If a user tries to connect to a pair programming problem while the pair programming server is down, the shared code editor will display "Connecting..." forever. This means that the server is down or the user is unable to connect to the server. 
 
 ####Dependencies
 

@@ -2,7 +2,7 @@
 
 If you just want to test it, there is a demo version [here](http://onefish.cs.unc.edu:2527).
 
-If you want to install Bricks yourself, you will first need to install [NodeJS](https://nodejs.org/en/download/) and [MongoDB](https://docs.mongodb.org/manual/installation/).  
+If you want to install Bricks yourself, use the following instructions:
 
 #### Installing NodeJS, Sails, and Bower, and other top-level JavaScript dependencies
 1. Download and run the installer for your system from [here](https://nodejs.org/en/download/).

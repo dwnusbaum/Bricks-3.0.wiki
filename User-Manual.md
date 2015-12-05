@@ -18,12 +18,11 @@
    1. If you would like to test the code in the group editor, you can press the 'Test Code' button in the group code editor controls.  Only you will see the testing results.
 
 ### Bricks Admin
+* We are using ShareJS 0.6, because it is more stable than the 0.7 release for our purposes. THe current configuration keeps all of the current pair documents in memory, but if this proves to be undesirable it can be configured to store them in a database as well.
 * Marking a problem as a Pair Problem
     1. When adding/editing a problem, there is a field called 'Max Users'.  If this field is set to 1, then the problem is normal, and does not have any pair programming functionality.  If it is set to a number greater than 1, then the problem will be a pair problem, and the students will be able to work in groups.
 * Viewing the current pairs for a Pair Problem
     1. In the admin view, if you click on a pair problem in the left sidebar, the matrix will display all of the students in the class, grouped by their current pairing on the problem.
-* Connecting to a pair to provide assistance or to view the pair's coed while they are working on it
-    1. In the admin matrix on a pair problem, you can click on the rightmost part of a group to connect directly to that group's code.  You will not become a member of the pair, you will be directly connected.
 * Viewing everyone who was in the pair for a specific submission on a pair problem
     * In the admin view for a pair problem, the list of submissions contains a column that displays the Onyen's of everyone in the group at the time of submission.
 

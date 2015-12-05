@@ -35,7 +35,7 @@
 * [Test Plan](Test-Plan)
 * [Design Document](Design-Document)
 * [User Manual](User-Manual)
-* [Executable Code and Instructions](github.com/dwnusbaum/bricks)
+* [Executable Code and Instructions](Executable-Code-and-Instructions)
 
 ---
 

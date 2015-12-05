@@ -1,17 +1,11 @@
 ## Architecture
 
 #### Architecture of bricks as setup by previous developers
-Our Bricks auto-grading system is a typical Module-View-Controller web application, so it has a three-layer architecture.
-
-In the representation layer, the View provides clients a user-friendly interface with an organized category layout, so users can directly access different course sections (homework, quiz, test, user info, etc.). The Controller handles the users’ I/O activities. It gives users the ability to run local tests to examine their programming solution on their own machine before a submission. Once the user is confident about their code they can submit the code for grading.
-
-In the business layer, business logic handles the communication between the Controller and the Module. Once the Controller pushes a submitted JavaScript program to this middle level, the JavaScript code will be transformed into a JSON object. The JSON object is an abstract syntax tree that can be used to do a grade evaluation, both on functional correctness and style correctness. The last step of the business layer is to concatenate user information and program grade into a file object and update it to the database.
-
-In the data layer, the database is the core and all the communications between clients and database will be updated to both Viewer and Controller after a successful submission to synchronize all necessary information on all architecture components.
+Our Bricks auto-grading system is a MVC web application built using the [Sails](http://sailsjs.org/) MVC JavaScript framework. The models are Sails Waterline ORM models, whose exact schemas are given later in the document. The controllers are Sails controllers that use Waterline to interface with the models, and are called from the view. The view is built using Bootstrap and JQuery, but doesn't use any unifying framework to structure the JavaScript code.  Additionally, the view templates are built ejs templates, which Sails preprocesses into HTML templates automatically.
 
 #### Pair Programming additions
 
-In adding the ability for users to work on assignments together, what we call "Pair Programming", we had to change the architecture slightly.  We added an additional server to handle the backend of the pair programming. This is a NodeJS server, which is part of the ShareJS package that we implemented to enable concurrent editing of problems.
+To add the ability for users to work on assignments together, what we call "Pair Programming", we had to change the architecture slightly.  We added an additional server to handle the backend of the pair programming. This is a NodeJS server, which runs a library called [ShareJS](https://github.com/share/ShareJS) (We use version 0.6) that we used to enable concurrent editing of problems.
 
 ## Decomposition
 
@@ -225,16 +219,22 @@ Groups of users working on a paired programming problem together. Users can only
  //Array of users currently in pair
   users: {
     type: 'json',
+ },
+ //Flag of whether the pair is locked, preventing new users from joining the pair
+ isLocked: {
+    type: 'boolean',
  }
 ```
 
 ## Design decisions
 
-The biggest design decision that we had to make was how to setup pairs. We decided that pairs would be stored per problem, and that each user can only be in one pair on a specific problem at a time. This means that we do not have a record of all pairs that a user works with on a specific problem, we only have a record of their most recent pair.  To keep track of past pairs, we decided that it was sufficient to store the list of users in each pair in the submissions of each of the group members. This way, a single, simple lookup in the pairs table gives us the current state of all pairs, which we can use to display the ui for selecting a pair to join, but we also still have a record of who worked in pairs together at the time of submission. Students could game this system by leaving a pair right before their former group member submits code for the problem, but after talking with Professor Stotts we decided this was an acceptable tradeoff.
+The biggest design decision that we had to make was how to setup pairs. We decided that pairs would be stored per problem, and that each user can only be in one pair on a specific problem at a time. This means that we do not have a record of all pairs that a user works with on a specific problem, we only have a record of their most recent pair.  To keep track of past pairs, we decided that it was sufficient to store the list of users in each pair in the submissions of each of the group members. This way, a single, simple lookup in the pairs table gives us the current state of all pairs, which we can use to display the UI for selecting a pair to join, but we also still have a record of who worked in pairs together at the time of submission. Students could game this system by leaving a pair right before their former group member submits code for the problem, but after talking with Professor Stotts we decided this was an acceptable tradeoff.
+
+If a user tries to connect to a pair programming problem while the pair programming server is down, the shared code editor will display "Connecting.." forever. This means that the server is down or the user is unable to connect to the server. 
 
 ####Dependencies
 
-**ShareJS**: Server & client library to allow concurrent editing of any kind of content via OT (Operational Transform, same technology behind Google Docs). Allows multiple users to work on the same problem and concurrently edit it.
+**ShareJS 0.6**: Server & client library to allow concurrent editing of any kind of content via OT (Operational Transform, same technology behind Google Docs). Allows multiple users to work on the same problem and concurrently edit it.
 
 **Toastr**: JS notification library
 

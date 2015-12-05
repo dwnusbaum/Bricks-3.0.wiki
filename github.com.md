@@ -13,13 +13,13 @@ If you want to install Bricks yourself, use the following instructions:
 2. In the terminal, run `mkdir -p /data/db`. You can replace /data/db with any path you choose.
 3. `mongod --dbpath /data/db`. Must be the same as the directory from the previous command.
 4. In another terminal window type `mongo`.
-5. `use Comp523Bricks`
-6. Close the terminal windows for `mongod` and `mongo`
+5. In the mongo shell, type `use Comp523Bricks`.
+6. Close the terminal windows for `mongod` and `mongo`.
 
 #### Installing Bricks
 1. Clone the Bricks Git repository to your desired directory.
 2. In the terminal, `cd` to the previous directory.
-3. `npm install`
+3. Run the following commands: `npm install`.
 4. `bower install`
 5. `cd pair-programming`
 6. `npm install`

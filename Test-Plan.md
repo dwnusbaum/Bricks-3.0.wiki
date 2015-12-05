@@ -16,8 +16,8 @@ How are you going to generate test cases?
 * List expected behavior
 
 ### Stress Testing
-
 To stress test the pair server:
+
 1. Run `node bricks/pair-programming/server.js -test` to start the pair server in test mode.
 2. Leave that command running, and in another window run `cd bricks/pair-programming/test`.
 3. Run `node stress-test NUM_GROUPS GROUP_SIZE` where NUM_GROUPS is the number of pairs you wish to test, and GROUP_SIZE is the number of people you want to be in each group.

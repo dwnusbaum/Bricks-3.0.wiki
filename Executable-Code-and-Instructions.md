@@ -26,6 +26,7 @@ If you want to install Bricks yourself, use the following instructions:
 
 #### Running Bricks
 To run Bricks, you have to run MongoDB and two additional servers.
+
 1. MongoDB
     1. `mongod --dbpath /data/db`
 2. Pair Programming Server

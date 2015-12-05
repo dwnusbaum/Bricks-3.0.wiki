@@ -31,8 +31,8 @@ The instructor is the only one who creates new problems or edit existing ones.
     - A single pair programming problem is only graded once per pair, because it only exists in the database once.
 2. The TA provides feedback to a pair of students on a pair programming problem.
     - The instructor writes his feedback once, and both students are notified automatically.
-3. The TA wants to view which students are working together.
-    - The matrix for a particular problem sorts the students by pairs according to who is working together.
+3. The TA wants to view which students are working together (On the Matrix).
+    - The matrix for a particular problem groups the students according to who is working together.
 
 ##Requirements
 

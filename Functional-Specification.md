@@ -16,7 +16,7 @@ The student is someone in COMP 110 who is assigned pair programming problems to 
     - Students can test the code locally as normal by pressing the "test locally" button.
     - If either student submits a question or share request for the problem, the other student can see the same request.
 3. Once the students are happy with their work, they submit the assignment.
-    - When one student clicks submit, the problem is submitted for both students.
+    - Each student must submit their code separately, but their submissions contain a list of everyone who was in the group when that code was submitted.
 
 #### Instructor Use Cases
 The instructor is the only one who creates new problems or edit existing ones.

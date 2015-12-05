@@ -3,6 +3,8 @@
 #### Architecture of bricks as setup by previous developers
 Our Bricks auto-grading system is a MVC web application built using the [Sails](http://sailsjs.org/) MVC JavaScript framework. The models are Sails Waterline ORM models, whose exact schemas are given later in the document. The controllers are Sails controllers that use Waterline to interface with the models, and are called from the view. The view is built using Bootstrap and JQuery, but doesn't use any unifying framework to structure the JavaScript code.  Additionally, the view templates are built ejs templates, which Sails preprocesses into HTML templates automatically.
 
+For more info from previous Bricks developers, see [here](http://bricks.web.unc.edu).
+
 #### Pair Programming additions
 
 To add the ability for users to work on assignments together, what we call "Pair Programming", we had to change the architecture slightly.  We added an additional server to handle the backend of the pair programming. This is a NodeJS server, which runs a library called [ShareJS](https://github.com/share/ShareJS) (We use version 0.6) that we used to enable concurrent editing of problems.

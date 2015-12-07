@@ -14,7 +14,6 @@ The student is someone in COMP 110 who is assigned pair programming problems to 
 2. A student has created a new session or connected to an existing session.
     - This code input box appears and is editable by both students, who see each other's changes.
     - Students can test the code locally as normal by pressing the "test locally" button.
-    - If either student submits a question or share request for the problem, the other student can see the same request.
 3. Once the students are happy with their work, they submit the assignment.
     - Each student must submit their code separately, but their submissions contain a list of everyone who was in the group when that code was submitted.
 

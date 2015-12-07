@@ -1,4 +1,17 @@
-###Test Plan
+##The Ideal Plan
+* Write unit tests for all existing bricks code
+* Test UI features of bricks in a variety of browsers (IE, Chrome, Firefox, Safari)
+
+
+Platforms to be tested
+Test Cases
+In addition they may include (as appropriate):
+
+Expected results of test cases
+Link to automated test cases or files needed for testing
+Whether there will be freelance testing and if so who and when it will be done
+
+###The Intended Test Plan
 
 What are you planning to test? 
 * Testing of pair programming functionality

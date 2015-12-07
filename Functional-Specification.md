@@ -8,9 +8,11 @@ The student is someone in COMP 110 who is assigned pair programming problems to 
         - The student sees the normal interface and nothing special happens.
     - The problem is a pair programming problem.
         - If the student has already started working with another student (There is an entry in the database for this problem with their name in it) then they see the pair programming interface.(2)
-        - Otherwise the usual code input section is replaced with a list of Onyens.
+        - Otherwise the usual code input section is replaced with a list of Onyens and Pairs.
             - The student selects the person they are working with.
                 - A database entry is created for this pair programming problem and student.
+            - The student selects the pair they wish to join
+                - They are added to the chosen pair in the database
 2. A student has created a new session or connected to an existing session.
     - This code input box appears and is editable by both students, who see each other's changes.
     - Students can test the code locally as normal by pressing the "test locally" button.

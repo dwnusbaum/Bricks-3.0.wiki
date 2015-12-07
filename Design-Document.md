@@ -34,7 +34,7 @@ The main data model we added is "pairs". Pairs are groups of users who are worki
 
 (see detailed data definitions for more detailed look at pairs)
 
-## TODO: Detailed module definitions
+## Detailed module definitions
 
 **Acorn.js**: external js parser
 

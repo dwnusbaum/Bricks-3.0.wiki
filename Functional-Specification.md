@@ -36,9 +36,14 @@ The instructor is the only one who creates new problems or edit existing ones.
 
 ## Requirements from Client
 
-1. Pair Programming - Allow multiple students to work together on the same problem.
-2. Implement improved style checking.
-3. Add polling/clickers
+1. Implement Pair Programming
+    * Make it useable for students
+    * Show users in pair for submissions
+    * Add pair view for admin matrix 
+2. (Here and below is nice-to-have, but pair programming was the primary goal) Add a way for students to share unsubmitted code
+3. Add some form of polling/clickers
+4. Add Java/Other language interpreters
+5. Refactor the style checker
 
 ## Self-imposed Requirements
 1. Refactor Views - Keep views DRY.  Move repeated HTML into templates.

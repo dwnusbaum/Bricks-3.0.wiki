@@ -1,5 +1,5 @@
 ##The Ideal Plan
-* Write unit tests for all existing bricks code
+* Write unit tests for all existing bricks code 
 ** Test eadf
 * Test UI features of bricks in a variety of browsers (IE, Chrome, Firefox, Safari)
 

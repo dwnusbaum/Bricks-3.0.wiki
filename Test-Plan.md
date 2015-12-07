@@ -1,5 +1,6 @@
 ##The Ideal Plan
 * Write unit tests for all existing bricks code
+**Test eadf
 * Test UI features of bricks in a variety of browsers (IE, Chrome, Firefox, Safari)
 
 
@@ -11,7 +12,7 @@ Expected results of test cases
 Link to automated test cases or files needed for testing
 Whether there will be freelance testing and if so who and when it will be done
 
-###The Intended Test Plan
+##The Intended Test Plan
 
 What are you planning to test? 
 * Testing of pair programming functionality

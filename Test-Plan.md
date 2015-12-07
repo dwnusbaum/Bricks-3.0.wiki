@@ -32,7 +32,7 @@ Pair programming has many edge cases. We list the most important things to check
 * Make sure users can't join pairs that are already full.
 
 ### Our automated tests
-The tests for pairs can be run using 'npm test'.  The tests should all return green (if they pass) and will be red with an error message if they fail.
+The tests for pairs can be run using `npm test`.  The tests should all return green (if they pass) and will be red with an error message if they fail.
 
 test/e2e/PairsFlow test.js file tests an example pairs workflow in Bricks.  Because all of the backend functions for pairs rely on database info, they are difficult to unit test.  On the other hand, it is easy to do an end-to-end test of the functions by calling the different function in a specific order and making sure the results are correct. 
 

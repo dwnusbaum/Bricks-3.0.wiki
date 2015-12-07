@@ -86,16 +86,3 @@ This will create NUM_GROUPS groups, each with GROUP_SIZE members, and cause each
 Use Activity Monitor or Task Manager to see how much CPU and memory the node pair programming server takes while the groups are messaging each other.  Additionally, there is a simple test console you can visit by going to http://127.0.0.1:2528 in your browser.  Use the group id field to connect to a specific group, and then you will be able to see all of the messages that group is sending in real-time, and modify that group's document if you wish.
 
 We found that performance scales well with a large number of groups as long as the number of people per group is small.  Increasing the number of people per group causes a larger performance hit.  In our testing, we found that 500 pairs and 20 groups of 20 were roughly sensible limits for the server's capacity.
-
-### Stress Testing
-To stress test the pair server:
-
-1. Run `node bricks/pair-programming/server.js -test` to start the pair server in test mode.
-2. Leave that command running, and in another window run `cd bricks/pair-programming/test`.
-3. Run `node stress-test NUM_GROUPS GROUP_SIZE` where NUM_GROUPS is the number of pairs you wish to test, and GROUP_SIZE is the number of people you want to be in each group.
-
-This will create NUM_GROUPS groups, each with GROUP_SIZE members, and cause each group member to connect to a ShareJS document for their group, and write a message every 2 seconds, until you close the command using CTRL+C.
-
-Use Activity Monitor or Task Manager to see how much CPU and memory the node pair programming server takes while the groups are messaging each other.  Additionally, there is a simple test console you can visit by going to http://127.0.0.1:2528 in your browser.  Use the group id field to connect to a specific group, and then you will be able to see all of the messages that group is sending in real-time, and modify that group's document if you wish.
-
-We found that performance scales well with a large number of groups as long as the number of people per group is small.  Increasing the number of people per group causes a larger performance hit.  In our testing, we found that 500 pairs and 20 groups of 20 were roughly sensible limits for the server's capacity.

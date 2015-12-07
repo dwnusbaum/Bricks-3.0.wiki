@@ -42,7 +42,9 @@ The instructor is the only one who creates new problems or edit existing ones.
     * Make it useable for students
     * Show users in pair for submissions
     * Add pair view for admin matrix 
+
 (Below is nice-to-have, but pair programming was the primary goal) 
+
 1. Add a way for students to share unsubmitted code
 2. Add some form of polling/clickers
 3. Add Java/Other language interpreters

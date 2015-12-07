@@ -34,6 +34,7 @@ To run Bricks, you have to run MongoDB and two additional servers.
     2. `node server.js`
 3. Bricks Web Server
     1. `cd bricks`
-    2. sails lift --port DESIRED_PORT
-4. Open your browser and visit 127.0.0.1:DESIRED_PORT.
+    2. `grunt build`
+    3. `sails lift --port DESIRED_PORT`
+4. Open your browser and visit `127.0.0.1:DESIRED_PORT`.
     

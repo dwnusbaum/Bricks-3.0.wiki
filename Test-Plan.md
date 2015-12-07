@@ -1,5 +1,4 @@
 ##The Ideal Plan
-Write unit tests for the following:
 * Write unit tests for the existing models (User, Submission, Setting, Problem, Folder, Pair)
 * Write unit tests for the corresponding controllers
 * Stress test bricks as a whole (max # of concurrent users, max # of users pair programming, max # of feedbacks/shares submitted or viewed in matrix concurrently)

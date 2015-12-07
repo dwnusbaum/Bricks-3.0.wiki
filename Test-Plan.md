@@ -3,18 +3,8 @@ Write unit tests for the following:
 * Write unit tests for the existing models (User, Submission, Setting, Problem, Folder, Pair)
 * Write unit tests for the corresponding controllers
 * Stress test bricks as a whole (max # of concurrent users, max # of users pair programming, max # of feedbacks/shares submitted or viewed in matrix concurrently)
-
 * Test UI features of bricks in a variety of browsers (IE, Chrome, Firefox, Safari)
-
-
-Platforms to be tested
-Test Cases
-In addition they may include (as appropriate):
-
-Expected results of test cases
-Link to automated test cases or files needed for testing
-Whether there will be freelance testing and if so who and when it will be done
-
+* Perform usability testing with both students currently using Bricks and prospective students.  The prospective students would ideally also have varying degrees of programming experience
 
 ##The Intended Test Plan
 

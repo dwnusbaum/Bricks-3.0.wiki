@@ -42,10 +42,11 @@ The instructor is the only one who creates new problems or edit existing ones.
     * Make it useable for students
     * Show users in pair for submissions
     * Add pair view for admin matrix 
-2. (Here and below is nice-to-have, but pair programming was the primary goal) Add a way for students to share unsubmitted code
-3. Add some form of polling/clickers
-4. Add Java/Other language interpreters
-5. Refactor the style checker
+(Below is nice-to-have, but pair programming was the primary goal) 
+1. Add a way for students to share unsubmitted code
+2. Add some form of polling/clickers
+3. Add Java/Other language interpreters
+4. Refactor the style checker
 
 ## Self-imposed Requirements
 1. Refactor Views - Keep views DRY.  Move repeated HTML into templates.

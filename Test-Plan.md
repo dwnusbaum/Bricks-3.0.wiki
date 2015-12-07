@@ -27,3 +27,12 @@ This will create NUM_GROUPS groups, each with GROUP_SIZE members, and cause each
 Use Activity Monitor or Task Manager to see how much CPU and memory the node pair programming server takes while the groups are messaging each other.  Additionally, there is a simple test console you can visit by going to http://127.0.0.1:2528 in your browser.  Use the group id field to connect to a specific group, and then you will be able to see all of the messages that group is sending in real-time, and modify that group's document if you wish.
 
 We found that performance scales well with a large number of groups as long as the number of people per group is small.  Increasing the number of people per group causes a larger performance hit.  In our testing, we found that 500 pairs and 20 groups of 20 were roughly sensible limits for the server's capacity.
+
+### Testing of Pairs
+The tests for pairs can be run using 'npm test'.  The tests should all return green (if they pass) and will be red with an error message if they fail.
+
+The Pairs.test.js file tests the pair model by testing the.
+
+The PairsController test.js file tests the Pair Controller.  It contains tests for the read and readForDisplay methods in the controller.
+
+The PairsFlow test.js file tests an example workflow and various scenarios regarding paris in Bricks.  The test begins by creating and authenticating a three new test users that are automatically deleted after the tests are completed.  A test is run that verifies if a pair is properly stored when two users begin to work together and that that pair can be returned properly.  A new user is added to the pair to ensure that pairs can be expanded after creation.  The pair is unlocked and then locked, and then users leaving the pair and the pair being deleted are tested. 
